@@ -1,0 +1,21 @@
+{
+  "name": "Veyra-Demo",
+  "tree": {
+    "$className": "DataModel",
+    "ReplicatedStorage": {
+      "$className": "ReplicatedStorage",
+      "Veyra": {
+        "$path": "src"
+      }
+    },
+    "StarterPlayer": {
+      "$className": "StarterPlayer",
+      "StarterPlayerScripts": {
+        "$className": "StarterPlayerScripts",
+        "VeyraDemo": {
+          "$path": "examples/Demo.client.luau"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,13 @@
+# Roblox / Rojo build output
+*.rbxl
+*.rbxlx
+*.rbxm
+*.rbxmx
+*.rbxl.lock
+
+# Wally
+Packages/
+ServerPackages/
+wally.lock
+
+.DS_Store

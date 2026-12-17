@@ -1,0 +1,10 @@
+[package]
+name = "xclassicgrblx1/veyra"
+description = "Veyra: a lightweight, themeable UI library for Roblox (Luau)."
+version = "1.0.0"
+registry = "https://github.com/UpliftGames/wally-index"
+realm = "shared"
+license = "MIT"
+authors = ["XclassicgRBLX1"]
+include = ["src", "src/**", "default.project.json", "LICENSE", "README.md"]
+exclude = ["**"]
